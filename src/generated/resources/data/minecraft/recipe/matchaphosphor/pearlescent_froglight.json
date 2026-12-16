@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "G": {
+      "item": "minecraft:glow_ink_sac"
+    },
+    "P": {
+      "tag": "c:dyes/magenta"
+    },
+    "R": {
+      "tag": "c:glass_blocks/colorless"
+    }
+  },
+  "pattern": [
+    "GRG",
+    "RPR",
+    "GRG"
+  ],
+  "result": {
+    "count": 4,
+    "id": "minecraft:pearlescent_froglight"
+  }
+}

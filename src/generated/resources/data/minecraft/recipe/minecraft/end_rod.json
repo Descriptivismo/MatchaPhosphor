@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "E": {
+      "item": "minecraft:glow_ink_sac"
+    },
+    "S": {
+      "tag": "c:glass_panes/colorless"
+    }
+  },
+  "pattern": [
+    "SES",
+    "SES",
+    "SES"
+  ],
+  "result": {
+    "count": 6,
+    "id": "minecraft:end_rod"
+  }
+}
