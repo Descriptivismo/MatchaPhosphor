@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "minecraft:matchaphosphor/ochre_froglight"
+        "recipe": "minecraft:end_rod"
       },
       "trigger": "minecraft:recipe_unlocked"
     }
@@ -26,7 +26,7 @@
   ],
   "rewards": {
     "recipes": [
-      "minecraft:matchaphosphor/ochre_froglight"
+      "minecraft:end_rod"
     ]
   }
 }

@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "minecraft:matchaphosphor/verdant_froglight"
+        "recipe": "matchaphosphor:pearlescent_froglight"
       },
       "trigger": "minecraft:recipe_unlocked"
     }
@@ -26,7 +26,7 @@
   ],
   "rewards": {
     "recipes": [
-      "minecraft:matchaphosphor/verdant_froglight"
+      "matchaphosphor:pearlescent_froglight"
     ]
   }
 }
