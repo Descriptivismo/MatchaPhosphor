@@ -2,12 +2,16 @@ package net.descriptivismo.matchaphosphor.datagen;
 
 import net.descriptivismo.matchaphosphor.MatchaPhosphor;
 import net.minecraft.core.HolderLookup;
+import net.minecraft.core.registries.Registries;
 import net.minecraft.data.PackOutput;
 import net.minecraft.data.recipes.*;
+import net.minecraft.resources.ResourceKey;
+import net.minecraft.resources.ResourceLocation;
 import net.minecraft.tags.TagKey;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.item.crafting.Ingredient;
+import net.minecraft.world.item.crafting.Recipe;
 import net.minecraft.world.level.ItemLike;
 import net.neoforged.neoforge.common.Tags;
 
@@ -20,11 +24,11 @@ public class ModRecipeProvider extends RecipeProvider {
     }
 
     @Override
-    protected void buildRecipes(RecipeOutput recipeOutput) {
+    protected void buildRecipes(RecipeOutput output) {
 
-        froglightRecipe(recipeOutput, Items.PEARLESCENT_FROGLIGHT, Tags.Items.DYES_MAGENTA, "pearlescent_froglight");
-        froglightRecipe(recipeOutput, Items.OCHRE_FROGLIGHT, Tags.Items.DYES_YELLOW, "ochre_froglight");
-        froglightRecipe(recipeOutput, Items.VERDANT_FROGLIGHT, Tags.Items.DYES_LIME, "verdant_froglight");
+        froglightRecipe(output, Items.PEARLESCENT_FROGLIGHT, Tags.Items.DYES_MAGENTA, "pearlescent_froglight");
+        froglightRecipe(output, Items.OCHRE_FROGLIGHT, Tags.Items.DYES_YELLOW, "ochre_froglight");
+        froglightRecipe(output, Items.VERDANT_FROGLIGHT, Tags.Items.DYES_LIME, "verdant_froglight");
 
         ShapedRecipeBuilder.shaped(
                         RecipeCategory.BUILDING_BLOCKS,
@@ -36,7 +40,7 @@ public class ModRecipeProvider extends RecipeProvider {
                 .pattern("SES")
                 .pattern("SES")
                 .unlockedBy("has_phosphor", has(Items.GLOW_INK_SAC))
-                .save(recipeOutput, "minecraft/end_rod");
+                .save(output);
 
         SimpleCookingRecipeBuilder.smelting(
                         Ingredient.of(Items.GLOW_LICHEN),
@@ -45,7 +49,7 @@ public class ModRecipeProvider extends RecipeProvider {
                         0.3F, 200
         )
                 .unlockedBy("has_glow_lichen", has(Items.GLOW_LICHEN))
-                .save(recipeOutput, appendNamespace("phosphor_from_glow_lichen"));
+                .save(output, resourceLocation("phosphor_from_glow_lichen"));
 
     }
 
@@ -61,10 +65,10 @@ public class ModRecipeProvider extends RecipeProvider {
                 .pattern("RPR")
                 .pattern("GRG")
                 .unlockedBy("has_phosphor", has(Items.GLOW_INK_SAC))
-                .save(recipeOutput, appendNamespace(froglightName));
+                .save(recipeOutput, resourceLocation(froglightName));
     }
 
-    private static String appendNamespace(String id) {
-        return MatchaPhosphor.MODID + "/" + id;
+    private ResourceLocation resourceLocation(String name) {
+        return ResourceLocation.fromNamespaceAndPath(MatchaPhosphor.MODID, name);
     }
 }
