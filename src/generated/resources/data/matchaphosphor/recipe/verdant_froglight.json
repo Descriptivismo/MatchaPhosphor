@@ -2,15 +2,9 @@
   "type": "minecraft:crafting_shaped",
   "category": "building",
   "key": {
-    "G": {
-      "item": "minecraft:glow_ink_sac"
-    },
-    "P": {
-      "tag": "c:dyes/lime"
-    },
-    "R": {
-      "tag": "c:glass_blocks/colorless"
-    }
+    "G": "minecraft:glow_ink_sac",
+    "P": "#c:dyes/lime",
+    "R": "#c:glass_blocks/colorless"
   },
   "pattern": [
     "GRG",

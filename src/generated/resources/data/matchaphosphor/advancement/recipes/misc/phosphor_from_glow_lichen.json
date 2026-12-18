@@ -1,11 +1,11 @@
 {
   "parent": "minecraft:recipes/root",
   "criteria": {
-    "has_phosphor": {
+    "has_glow_lichen": {
       "conditions": {
         "items": [
           {
-            "items": "minecraft:glow_ink_sac"
+            "items": "minecraft:glow_lichen"
           }
         ]
       },
@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "minecraft:matchaphosphor/pearlescent_froglight"
+        "recipes": "matchaphosphor:phosphor_from_glow_lichen"
       },
       "trigger": "minecraft:recipe_unlocked"
     }
@@ -21,12 +21,12 @@
   "requirements": [
     [
       "has_the_recipe",
-      "has_phosphor"
+      "has_glow_lichen"
     ]
   ],
   "rewards": {
     "recipes": [
-      "minecraft:matchaphosphor/pearlescent_froglight"
+      "matchaphosphor:phosphor_from_glow_lichen"
     ]
   }
 }

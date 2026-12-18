@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "minecraft:matchaphosphor/ochre_froglight"
+        "recipes": "matchaphosphor:ochre_froglight"
       },
       "trigger": "minecraft:recipe_unlocked"
     }
@@ -26,7 +26,7 @@
   ],
   "rewards": {
     "recipes": [
-      "minecraft:matchaphosphor/ochre_froglight"
+      "matchaphosphor:ochre_froglight"
     ]
   }
 }
